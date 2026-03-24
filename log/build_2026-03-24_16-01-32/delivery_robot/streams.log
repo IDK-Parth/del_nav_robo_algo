@@ -1,0 +1,26 @@
+[0.956s] Invoking command in '/home/tanvi/robot_ws/src/delivery_robot': PYTHONPATH=/home/tanvi/robot_ws/build/delivery_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/delivery_robot build --build-base /home/tanvi/robot_ws/build/delivery_robot/build install --record /home/tanvi/robot_ws/build/delivery_robot/install.log --single-version-externally-managed install_data
+[1.241s] running egg_info
+[1.242s] writing ../../build/delivery_robot/delivery_robot.egg-info/PKG-INFO
+[1.243s] writing dependency_links to ../../build/delivery_robot/delivery_robot.egg-info/dependency_links.txt
+[1.244s] writing entry points to ../../build/delivery_robot/delivery_robot.egg-info/entry_points.txt
+[1.245s] writing requirements to ../../build/delivery_robot/delivery_robot.egg-info/requires.txt
+[1.245s] writing top-level names to ../../build/delivery_robot/delivery_robot.egg-info/top_level.txt
+[1.249s] reading manifest file '../../build/delivery_robot/delivery_robot.egg-info/SOURCES.txt'
+[1.251s] writing manifest file '../../build/delivery_robot/delivery_robot.egg-info/SOURCES.txt'
+[1.251s] running build
+[1.251s] running build_py
+[1.252s] copying delivery_robot/navigator.py -> /home/tanvi/robot_ws/build/delivery_robot/build/lib/delivery_robot
+[1.252s] running install
+[1.253s] running install_lib
+[1.255s] copying /home/tanvi/robot_ws/build/delivery_robot/build/lib/delivery_robot/navigator.py -> /home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages/delivery_robot
+[1.256s] byte-compiling /home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages/delivery_robot/navigator.py to navigator.cpython-310.pyc
+[1.257s] running install_data
+[1.257s] running install_egg_info
+[1.262s] removing '/home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages/delivery_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[1.263s] Copying ../../build/delivery_robot/delivery_robot.egg-info to /home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages/delivery_robot-0.0.0-py3.10.egg-info
+[1.266s] running install_scripts
+[1.294s] Installing fake_lidar script to /home/tanvi/robot_ws/install/delivery_robot/lib/delivery_robot
+[1.295s] Installing motor_sim script to /home/tanvi/robot_ws/install/delivery_robot/lib/delivery_robot
+[1.295s] Installing navigator script to /home/tanvi/robot_ws/install/delivery_robot/lib/delivery_robot
+[1.296s] writing list of installed files to '/home/tanvi/robot_ws/build/delivery_robot/install.log'
+[1.331s] Invoked command in '/home/tanvi/robot_ws/src/delivery_robot' returned '0': PYTHONPATH=/home/tanvi/robot_ws/build/delivery_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tanvi/robot_ws/install/delivery_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/delivery_robot build --build-base /home/tanvi/robot_ws/build/delivery_robot/build install --record /home/tanvi/robot_ws/build/delivery_robot/install.log --single-version-externally-managed install_data

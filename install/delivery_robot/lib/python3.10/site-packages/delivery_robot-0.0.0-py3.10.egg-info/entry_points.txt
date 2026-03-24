@@ -1,0 +1,5 @@
+[console_scripts]
+fake_lidar = delivery_robot.fake_lidar:main
+motor_sim = delivery_robot.motor_sim:main
+navigator = delivery_robot.navigator:main
+
